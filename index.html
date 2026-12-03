@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>امتحان الإنجليزي — الصف الثالث الإعدادي</title>
+<meta name="description" content="امتحان اختيار من متعدد في الإنجليزي للصف الثالث الإعدادي — 35 سؤال مع التصحيح.">
+<style>
+:root{
+  --bg:#0f1720; --card:#ffffff; --ink:#12202e; --muted:#5f7285;
+  --line:#e3e9f0; --brand:#0e7c66; --brand-2:#0b5f4f;
+  --ok:#12855f; --okbg:#e7f7f0; --bad:#c0392b; --badbg:#fdecea;
+  --shadow:0 6px 24px rgba(12,28,42,.10);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  font-family:system-ui,-apple-system,"Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif;
+  background:#eef2f6; color:var(--ink); line-height:1.7;
+  min-height:100vh; display:flex; justify-content:center;
+  padding:18px 14px 40px;
+}
+.wrap{width:100%;max-width:720px}
+.card{background:var(--card);border-radius:20px;box-shadow:var(--shadow);padding:22px 20px;margin-bottom:16px}
+h1{font-size:1.32rem;margin:0 0 6px;line-height:1.5}
+.sub{color:var(--muted);font-size:.92rem;margin:0}
+.hero{background:linear-gradient(135deg,#0e7c66,#0b4f6c);color:#fff;border-radius:20px;padding:26px 22px;margin-bottom:16px;box-shadow:var(--shadow)}
+.hero h1{color:#fff;font-size:1.45rem}
+.hero .sub{color:rgba(255,255,255,.85)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chip{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);color:#fff;font-size:.8rem;padding:5px 11px;border-radius:999px}
+label.fld{display:block;font-size:.9rem;color:var(--muted);margin:0 0 6px}
+input[type=text],input[type=tel]{width:100%;padding:14px 16px;font-size:1.05rem;border:1.5px solid var(--line);border-radius:14px;font-family:inherit;background:#fbfcfe;color:var(--ink)}
+input[type=text]:focus{outline:none;border-color:var(--brand);background:#fff}
+.btn{display:block;width:100%;border:0;border-radius:14px;padding:15px 18px;font-size:1.05rem;font-family:inherit;font-weight:700;cursor:pointer;transition:.15s;margin-top:12px}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2)}
+.btn-primary:disabled{background:#c3cfd9;cursor:not-allowed}
+.btn-ghost{background:#f1f5f9;color:var(--ink)}
+.btn-ghost:hover{background:#e6ecf3}
+.bar{height:8px;background:#e8eef4;border-radius:99px;overflow:hidden;margin-bottom:16px}
+.bar>i{display:block;height:100%;background:linear-gradient(90deg,#0e7c66,#16a085);width:0;transition:width .25s ease}
+.qtop{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap}
+.qnum{font-weight:700;font-size:.9rem;color:var(--brand)}
+.badge{font-size:.76rem;padding:4px 10px;border-radius:999px;background:#eef6f3;color:#0b5f4f;border:1px solid #cfe8df}
+.badge.story{background:#fff4e6;color:#8a5a00;border-color:#f3ddb8}
+.qtext{font-size:1.12rem;margin:0 0 16px;line-height:1.75}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{display:flex;align-items:flex-start;gap:12px;width:100%;text-align:right;background:#fbfcfe;border:1.6px solid var(--line);border-radius:14px;padding:13px 15px;font-size:1rem;font-family:inherit;color:var(--ink);cursor:pointer;transition:.12s}
+.opt:hover{border-color:#b9cad8;background:#fff}
+.opt .k{flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:#eef2f6;color:#4a5d6e;display:grid;place-items:center;font-size:.85rem;font-weight:700;font-family:Arial,sans-serif}
+.opt.sel{border-color:var(--brand);background:#effaf6}
+.opt.sel .k{background:var(--brand);color:#fff}
+.story{margin:0 0 14px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fbfcfe}
+.story summary{cursor:pointer;padding:12px 15px;font-weight:700;font-size:.95rem;color:var(--brand-2);list-style:none}
+.story summary::-webkit-details-marker{display:none}
+.story p{margin:0;padding:0 15px 15px;font-size:.95rem;color:#33475b;text-align:justify;line-height:1.85;direction:ltr;text-align:left}
+.score{text-align:center;padding:8px 0 4px}
+.score .big{font-size:3rem;font-weight:800;color:var(--brand);line-height:1.1;font-family:Arial,sans-serif}
+.score .of{color:var(--muted);font-size:1rem;margin-top:4px}
+.score .pct{display:inline-block;margin-top:12px;padding:6px 16px;border-radius:999px;font-weight:700;font-size:.95rem}
+.rev{margin-top:6px}
+.rev h2{font-size:1.05rem;margin:22px 0 10px}
+.item{border:1px solid var(--line);border-radius:14px;padding:13px 15px;margin-bottom:10px;background:#fff}
+.item .qq{font-size:.97rem;margin:0 0 8px;line-height:1.65}
+.ans{font-size:.9rem;margin:4px 0;display:flex;gap:8px;align-items:flex-start}
+.ans .lbl{color:var(--muted);flex:0 0 auto}
+.ans.ok{color:var(--ok)} .ans.bad{color:var(--bad)}
+.item.wrong{border-color:#f3c9c3;background:#fffafa}
+.note{font-size:.85rem;color:var(--muted);margin-top:14px;text-align:center;line-height:1.7}
+.hide{display:none!important}
+.row{display:flex;gap:10px}
+.row .btn{margin-top:0}
+@media(max-width:420px){ .hero h1{font-size:1.25rem} .qtext{font-size:1.05rem} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- START -->
+  <section id="start">
+    <div class="hero">
+      <h1>امتحان الإنجليزي</h1>
+      <p class="sub">الصف الثالث الإعدادي · الترم الأول</p>
+      <div class="chips">
+        <span class="chip">35 سؤال اختيار من متعدد</span>
+        <span class="chip">تصحيح فوري</span>
+      </div>
+    </div>
+    <div class="card">
+      <label class="fld" for="nm">اسمك</label>
+      <input id="nm" type="text" placeholder="اكتب اسمك هنا" autocomplete="name">
+      <label class="fld" for="ph" style="margin-top:14px">رقم التليفون</label>
+      <input id="ph" type="tel" inputmode="numeric" placeholder="01xxxxxxxxx" autocomplete="tel" dir="ltr" style="width:100%;padding:14px 16px;font-size:1.05rem;border:1.5px solid var(--line);border-radius:14px;font-family:inherit;background:#fbfcfe;color:var(--ink)">
+      <p id="err" class="note" style="color:#c0392b;display:none"></p>
+      <button class="btn btn-primary" id="go">ابدأ الامتحان</button>
+      <p class="note">إجاباتك بتروح لصاحب الامتحان بس.</p>
+      <p class="note">الامتحان قسمين: أسئلة عادية، وأسئلة على القصة. تقدر ترجع لسؤال قبله قبل ما تخلّص.</p>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="quiz" class="hide">
+    <div class="card">
+      <div class="bar"><i id="prog"></i></div>
+      <div class="qtop">
+        <span class="qnum" id="qnum"></span>
+        <span class="badge" id="badge"></span>
+      </div>
+      <details class="story hide" id="storyBox">
+        <summary>اقرأ القصة</summary>
+        <p id="storyTxt"></p>
+      </details>
+      <p class="qtext" id="qtext"></p>
+      <div class="opts" id="opts"></div>
+      <div class="row">
+        <button class="btn btn-ghost" id="back" style="flex:0 0 34%">السابق</button>
+        <button class="btn btn-primary" id="next" style="flex:1" disabled>التالي</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULT -->
+  <section id="result" class="hide">
+    <div class="card">
+      <div class="score">
+        <div class="big"><span id="sc">0</span> <span style="font-size:1.1rem;color:#5f7285">/ <span id="tot"></span></span></div>
+        <div class="of" id="who"></div>
+        <div class="pct" id="pct"></div>
+        <p id="sendst" class="note" style="text-align:center;margin-top:10px"></p>
+        <button class="btn btn-ghost" id="retry" style="display:none">إعادة المحاولة</button>
+      </div>
+      <div class="row" style="margin-top:18px">
+        <button class="btn btn-primary" id="share" style="flex:1">ابعت نتيجتك</button>
+        <button class="btn btn-ghost" id="again" style="flex:0 0 38%">من جديد</button>
+      </div>
+    </div>
+    <div class="card rev" id="rev"></div>
+  </section>
+
+</div>
+
+<script src="config.js"></script>
+<script src="questions.js"></script>
+<script>
+const DATA = window.EXAM;
+const LET = ["أ","ب","ج","د"];
+const AR = ["a","b","c","d"];
+let i = 0, answers = new Array(DATA.questions.length).fill(null), name = "";
+
+const $ = id => document.getElementById(id);
+const el = (t,c,h) => { const e=document.createElement(t); if(c)e.className=c; if(h!=null)e.innerHTML=h; return e; };
+
+function show(id){
+  ["start","quiz","result"].forEach(s=>$(s).classList.toggle("hide", s!==id));
+  window.scrollTo({top:0,behavior:"instant"});
+}
+
+let phone = "";
+function tryStart(){
+  name = ($("nm").value||"").trim();
+  const raw = ($("ph").value||"").trim().replace(/[٠-٩]/g, d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d));
+  phone = raw.replace(/[\s\-()]/g,"");
+  const e = $("err");
+  if(name.length<2){ e.textContent="اكتب اسمك"; e.style.display="block"; return; }
+  if(!/^\+?\d{8,15}$/.test(phone)){ e.textContent="اكتب رقم تليفون صحيح (أرقام بس)"; e.style.display="block"; return; }
+  e.style.display="none"; startQuiz();
+}
+$("go").onclick = tryStart;
+$("nm").addEventListener("keydown", e => { if(e.key==="Enter") $("ph").focus(); });
+$("ph").addEventListener("keydown", e => { if(e.key==="Enter") tryStart(); });
+
+function startQuiz(){ i=0; answers=new Array(DATA.questions.length).fill(null); render(); show("quiz"); }
+
+function render(){
+  const q = DATA.questions[i];
+  $("prog").style.width = ((i)/DATA.questions.length*100) + "%";
+  $("qnum").textContent = "السؤال " + (i+1) + " من " + DATA.questions.length;
+  const b = $("badge");
+  b.textContent = q.s==="C" ? "أسئلة القصة" : "أسئلة عادية";
+  b.className = "badge" + (q.s==="C" ? " story" : "");
+  $("storyBox").classList.toggle("hide", q.s!=="C");
+  $("qtext").textContent = q.q;
+  $("qtext").style.direction = "ltr";
+  $("qtext").style.textAlign = "left";
+
+  const box = $("opts"); box.innerHTML = "";
+  q.o.forEach((txt,idx)=>{
+    const btn = el("button","opt"+(answers[i]===idx?" sel":""));
+    btn.appendChild(el("span","k",AR[idx]));
+    const sp = el("span",null); sp.textContent = txt; sp.style.direction="ltr"; sp.style.textAlign="left"; sp.style.flex="1";
+    btn.appendChild(sp);
+    btn.onclick = ()=>{ answers[i]=idx; render(); };
+    box.appendChild(btn);
+  });
+  $("next").disabled = false;
+  $("next").textContent = (i===DATA.questions.length-1) ? "إرسال الامتحان" : (answers[i]===null ? "تخطي" : "التالي");
+  $("back").disabled = i===0;
+  $("back").style.opacity = i===0 ? .45 : 1;
+}
+
+$("next").onclick = ()=>{
+  if(i===DATA.questions.length-1){ finish(); } else { i++; render(); }
+};
+$("back").onclick = ()=>{ if(i>0){ i--; render(); } };
+
+function buildPayload(score){
+  const blank = answers.filter(a=>a===null).length;
+  return {name, phone, submitted_at:new Date().toISOString(), attempt_id:(crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.random()),
+    total:DATA.questions.length, score, correct:score, blank, wrong:DATA.questions.length-score-blank,
+    choices:answers.map(a=>a===null?"":AR[a]).join(",")};
+}
+let payload=null;
+async function sendResult(){
+  const st=$("sendst"), rt=$("retry");
+  rt.style.display="none";
+  if(!window.SUBMIT_URL){ st.textContent="⚠️ الإرسال لسه متظبطش"; st.style.color="#c0392b"; rt.style.display="block"; return; }
+  st.textContent="بنبعت نتيجتك..."; st.style.color="#5f7285";
+  try{
+    await fetch(window.SUBMIT_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload)});
+    st.textContent="✅ تم إرسال نتيجتك لصاحب الامتحان"; st.style.color="#12855f";
+  }catch(e){ st.textContent="⚠️ الإرسال فشل. تأكد من النت واضغط إعادة المحاولة"; st.style.color="#c0392b"; rt.style.display="block"; }
+}
+function finish(){
+  let score = 0;
+  DATA.questions.forEach((q,idx)=>{ if(answers[idx]===q.c) score++; });
+  const pct = Math.round(score/DATA.questions.length*100);
+  $("sc").textContent = score;
+  $("who").textContent = name ? name + " · " + DATA.questions.length + " سؤال" : DATA.questions.length + " سؤال";
+  const p = $("pct");
+  p.textContent = pct + "%";
+  p.style.background = pct>=80 ? "#e7f7f0" : pct>=50 ? "#fff6e0" : "#fdecea";
+  p.style.color = pct>=80 ? "#12855f" : pct>=50 ? "#8a5a00" : "#c0392b";
+
+  const rev = $("rev"); rev.innerHTML = "";
+  rev.appendChild(el("h2",null,"الإجابات الصحيحة"));
+  DATA.questions.forEach((q,idx)=>{
+    const ok = answers[idx]===q.c;
+    const it = el("div","item"+(ok?"":" wrong"));
+    const qq = el("p","qq"); qq.textContent = (idx+1) + ". " + q.q; qq.style.direction="ltr"; qq.style.textAlign="left";
+    it.appendChild(qq);
+    if(!ok){
+      const a1 = el("div","ans bad");
+      a1.appendChild(el("span","lbl","إجابتك:"));
+      const s1 = el("span",null, answers[idx]===null ? "—" : (AR[answers[idx]] + ") " + q.o[answers[idx]]));
+      s1.style.direction="ltr"; a1.appendChild(s1); it.appendChild(a1);
+    }
+    const a2 = el("div","ans ok");
+    a2.appendChild(el("span","lbl", ok ? "صح:" : "الصح:"));
+    const s2 = el("span",null, AR[q.c] + ") " + q.o[q.c]);
+    s2.style.direction="ltr"; a2.appendChild(s2); it.appendChild(a2);
+    rev.appendChild(it);
+  });
+  payload=buildPayload(score); sendResult();
+  show("result");
+}
+
+$("retry").onclick = sendResult;
+$("share").onclick = ()=>{
+  let score=0; DATA.questions.forEach((q,idx)=>{ if(answers[idx]===q.c) score++; });
+  const txt = "نتيجتي في امتحان الإنجليزي: " + score + " من " + DATA.questions.length + (name ? " — " + name : "");
+  if(navigator.share){ navigator.share({text:txt}).catch(()=>{}); }
+  else { window.open("https://wa.me/?text=" + encodeURIComponent(txt), "_blank"); }
+};
+$("again").style.display="none";
+
+$("storyTxt").textContent = DATA.story;
+$("tot").textContent = DATA.questions.length;
+</script>
+</body>
+</html>

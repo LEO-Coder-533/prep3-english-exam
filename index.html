@@ -107,10 +107,6 @@ input[type=text]:focus{outline:none;border-color:var(--brand);background:#fff}
         <span class="qnum" id="qnum"></span>
         <span class="badge" id="badge"></span>
       </div>
-      <details class="story hide" id="storyBox">
-        <summary>اقرأ القصة</summary>
-        <p id="storyTxt"></p>
-      </details>
       <p class="qtext" id="qtext"></p>
       <div class="opts" id="opts"></div>
       <div class="row">
@@ -179,7 +175,6 @@ function render(){
   const b = $("badge");
   b.textContent = q.s==="C" ? "أسئلة القصة" : "أسئلة عادية";
   b.className = "badge" + (q.s==="C" ? " story" : "");
-  $("storyBox").classList.toggle("hide", q.s!=="C");
   $("qtext").textContent = q.q;
   $("qtext").style.direction = "ltr";
   $("qtext").style.textAlign = "left";
@@ -264,7 +259,6 @@ $("share").onclick = ()=>{
 };
 $("again").style.display="none";
 
-$("storyTxt").textContent = DATA.story;
 $("tot").textContent = DATA.questions.length;
 </script>
 </body>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>امتحان الإنجليزي — الصف الثالث الإعدادي</title>
-<meta name="description" content="امتحان اختيار من متعدد في الإنجليزي للصف الثالث الإعدادي — 35 سؤال مع التصحيح.">
+<meta name="description" content="امتحان اختيار من متعدد في الإنجليزي للصف الثالث الإعدادي.">
 <style>
 :root{
   --bg:#0f1720; --card:#ffffff; --ink:#12202e; --muted:#5f7285;
@@ -85,7 +85,7 @@ input[type=text]:focus{outline:none;border-color:var(--brand);background:#fff}
       <h1>امتحان الإنجليزي</h1>
       <p class="sub" dir="ltr" style="text-align:right">Prep 3 · English · First Term</p>
       <div class="chips">
-        <span class="chip">35 سؤال اختيار من متعدد</span>
+        <span class="chip"><span id="nq">35</span> سؤال اختيار من متعدد</span>
         <span class="chip">تصحيح فوري</span>
       </div>
     </div>
@@ -208,6 +208,7 @@ function buildPayload(score){
     choices:answers.map(a=>a===null?"":AR[a]).join(",")};
 }
 let payload=null;
+let tries=0;
 async function sendResult(){
   const st=$("sendst"), rt=$("retry");
   rt.style.display="none";
@@ -216,7 +217,7 @@ async function sendResult(){
   try{
     await fetch(window.SUBMIT_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload)});
     st.textContent="✅ تم إرسال نتيجتك لصاحب الامتحان"; st.style.color="#12855f";
-  }catch(e){ st.textContent="⚠️ الإرسال فشل. تأكد من النت واضغط إعادة المحاولة"; st.style.color="#c0392b"; rt.style.display="block"; }
+  }catch(e){ if(++tries<4){ st.textContent="بنعيد الإرسال..."; setTimeout(sendResult,3000); return; } st.textContent="⚠️ الإرسال فشل. تأكد من النت واضغط إعادة المحاولة"; st.style.color="#c0392b"; rt.style.display="block"; }
 }
 function finish(){
   let score = 0;
@@ -261,7 +262,7 @@ $("share").onclick = ()=>{
 };
 $("again").style.display="none";
 
-$("tot").textContent = DATA.questions.length;
+$("tot").textContent = DATA.questions.length; $("nq").textContent = DATA.questions.length;
 </script>
 </body>
 </html>

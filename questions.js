@@ -1,7 +1,7 @@
 // قائمة الأسئلة. عدّل هنا بس.
 // s: "A" سؤال عادي، "C" سؤال على القصة | q: السؤال | o: الاختيارات | c: رقم الإجابة الصح (يبدأ من 0)
 window.EXAM = {
-  "questions": [
+ "questions": [
   {
    "s": "A",
    "q": "Reading books is ............ because it helps you gain knowledge and understand different cultures.",
@@ -191,17 +191,6 @@ window.EXAM = {
   },
   {
    "s": "A",
-   "q": "The synonym of \"kind\" is ............ .",
-   "o": [
-    "cruel",
-    "unkind",
-    "great",
-    "friendly"
-   ],
-   "c": 3
-  },
-  {
-   "s": "A",
    "q": "We add the ............ \"in\" to the word \"appropriate\" to change it to the antonym.",
    "o": [
     "prefix",
@@ -345,17 +334,6 @@ window.EXAM = {
   },
   {
    "s": "C",
-   "q": "Some members wanted to ............, but Zeina encouraged them to go on.",
-   "o": [
-    "quit",
-    "compose",
-    "create",
-    "innovate"
-   ],
-   "c": 0
-  },
-  {
-   "s": "C",
    "q": "Being ............ helped Zeina become a good leader.",
    "o": [
     "strong",
@@ -375,17 +353,6 @@ window.EXAM = {
     "comfort"
    ],
    "c": 2
-  },
-  {
-   "s": "C",
-   "q": "The students were no longer just classmates, they were ........................ .",
-   "o": [
-    "teachers",
-    "a team",
-    "a game",
-    "tourists"
-   ],
-   "c": 1
   }
  ]
 };

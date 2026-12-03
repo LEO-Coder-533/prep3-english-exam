@@ -1,8 +1,7 @@
 // قائمة الأسئلة. عدّل هنا بس.
 // s: "A" سؤال عادي، "C" سؤال على القصة | q: السؤال | o: الاختيارات | c: رقم الإجابة الصح (يبدأ من 0)
 window.EXAM = {
- "story": "Zeina was chosen to lead her class's school garden project. She was excited, but she was also worried because the team had many different ideas. Her friend Nancy was unsure at first. She thought the project would be difficult because she did not know much about gardening, but she still wanted to help. Ms. Huda, their teacher, acted as a supportive guide. She helped Zeina talk to different students and listen to their opinions. A few weeks later, some of the plants did not grow well. Zeina did not blame anyone. Instead, she asked the team to meet and find the reason together. They discovered that the plants needed more water and more sunlight, so they made a simple watering schedule and moved the pots. Soon the garden looked beautiful. Zeina learned that a good leader takes responsibility and works with the team to solve problems.",
- "questions": [
+  "questions": [
   {
    "s": "A",
    "q": "Reading books is ............ because it helps you gain knowledge and understand different cultures.",
